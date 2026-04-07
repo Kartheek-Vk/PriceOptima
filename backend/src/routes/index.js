@@ -1,0 +1,34 @@
+import { Router } from 'express';
+import { authMiddleware } from '../middleware/auth.js';
+import authRoutes from './v1/auth-routes.js';
+import productsRoutes from './v1/products-routes.js';
+import predictionsRoutes from './v1/predictions-routes.js';
+import demandRoutes from './v1/demand-routes.js';
+import pricingRoutes from './v1/pricing-routes.js';
+import inventoryRoutes from './v1/inventory-routes.js';
+import profitRoutes from './v1/profit-routes.js';
+import alertsRoutes from './v1/alerts-routes.js';
+import analyticsRoutes from './v1/analytics-routes.js';
+import chatRoutes from './v1/chat-routes.js';
+import datasetsRoutes from './v1/datasets-routes.js';
+import settingsRoutes from './v1/settings-routes.js';
+import jobsRoutes from './v1/jobs-routes.js';
+import aiRoutes from './v1/ai-routes.js';
+
+export const router = Router();
+
+router.use('/auth', authRoutes);
+router.use(authMiddleware);
+router.use('/products', productsRoutes);
+router.use('/predictions', predictionsRoutes);
+router.use('/demand', demandRoutes);
+router.use('/pricing', pricingRoutes);
+router.use('/inventory', inventoryRoutes);
+router.use('/profit', profitRoutes);
+router.use('/alerts', alertsRoutes);
+router.use('/analytics', analyticsRoutes);
+router.use('/chat', chatRoutes);
+router.use('/ai', aiRoutes);
+router.use('/datasets', datasetsRoutes);
+router.use('/settings', settingsRoutes);
+router.use('/jobs', jobsRoutes);
