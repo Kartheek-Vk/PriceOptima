@@ -1,4 +1,5 @@
 # PriceOptima
+<<<<<<< HEAD
 
 Multi-tenant AI retail intelligence platform with an Express API, FastAPI AI service, React frontend, MongoDB persistence, async job processing, alert scheduling, dataset CRUD, and AI chat with OpenAI-compatible fallback support.
 
@@ -275,3 +276,6 @@ curl -X POST http://localhost:5000/api/datasets/analyze \
 ## Known Environment Limitation
 
 - MongoDB and Docker are not available in this execution environment, so full end-to-end runtime validation against the live database and `docker compose` was not possible here.
+=======
+End-to-end AI Retail Intelligence SaaS platform with a modern Next.js dashboard, Node.js backend, and FastAPI ML services for real-time predictions and business insights.
+>>>>>>> 02bb3e157c7f20d978ad3b8bd352054cba1ac6d2
